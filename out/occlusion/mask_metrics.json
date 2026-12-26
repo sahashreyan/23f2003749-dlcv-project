@@ -1,0 +1,15 @@
+{
+  "closing": {
+    "hidden_iou": 0.001157660772538149,
+    "hidden_recall": 0.001157660772538149,
+    "hidden_precision": 0.01818181818181818,
+    "full_iou": 0.6706710718705651
+  },
+  "hull": {
+    "hidden_iou": 0.520754273444533,
+    "hidden_recall": 0.59286411006156,
+    "hidden_precision": 0.9074279069044111,
+    "full_iou": 0.8321365581747803
+  },
+  "instances": 110
+}

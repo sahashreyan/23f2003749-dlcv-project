@@ -1,0 +1,27 @@
+# Python & Jupyter caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# Downloaded evaluation datasets & model caches
+coco/
+models/
+*.pt
+*.pth
+*.safetensors
+
+# Scratch logs & bulk per-layer PNG outputs
+out/*.txt
+out/*_test.png
+out/layer*_albedo.png
+out/layer*_shading.png
+out/sheet_cats.png
+out/sheet_street.png
+out/cats/*.png
+out/kitchen/*.png
+out/people/*.png
+out/street/*.png

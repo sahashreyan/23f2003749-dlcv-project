@@ -1,0 +1,74 @@
+[
+  {
+    "index": 0,
+    "file": "layer_00_animals_cat.png",
+    "label": "cat",
+    "group": "animals",
+    "depth": 0.5335896015167236,
+    "order": "0 = nearest",
+    "visible_area": 61093,
+    "amodal_area": 61093,
+    "albedo_file": "layer_00_albedo.png",
+    "shading_file": "layer_00_shading.png"
+  },
+  {
+    "index": 1,
+    "file": "layer_01_animals_cat.png",
+    "label": "cat",
+    "group": "animals",
+    "depth": 0.46426838636398315,
+    "order": "0 = nearest",
+    "visible_area": 54496,
+    "amodal_area": 54496,
+    "albedo_file": "layer_01_albedo.png",
+    "shading_file": "layer_01_shading.png"
+  },
+  {
+    "index": 2,
+    "file": "layer_02_objects_remote.png",
+    "label": "remote",
+    "group": "objects",
+    "depth": 0.1973523497581482,
+    "order": "0 = nearest",
+    "visible_area": 4282,
+    "amodal_area": 4310,
+    "albedo_file": "layer_02_albedo.png",
+    "shading_file": "layer_02_shading.png"
+  },
+  {
+    "index": 3,
+    "file": "layer_03_objects_remote.png",
+    "label": "remote",
+    "group": "objects",
+    "depth": 0.14764362573623657,
+    "order": "0 = nearest",
+    "visible_area": 2106,
+    "amodal_area": 2455,
+    "albedo_file": "layer_03_albedo.png",
+    "shading_file": "layer_03_shading.png"
+  },
+  {
+    "index": 4,
+    "file": "layer_04_furniture_couch.png",
+    "label": "couch",
+    "group": "furniture",
+    "depth": 0.47182512283325195,
+    "order": "0 = nearest",
+    "visible_area": 176533,
+    "amodal_area": 298510,
+    "albedo_file": "layer_04_albedo.png",
+    "shading_file": "layer_04_shading.png"
+  },
+  {
+    "index": 5,
+    "file": "layer_05_background_background.png",
+    "label": "background",
+    "group": "background",
+    "depth": 0.0,
+    "order": "0 = nearest",
+    "visible_area": 307200,
+    "amodal_area": 307200,
+    "albedo_file": "layer_05_albedo.png",
+    "shading_file": "layer_05_shading.png"
+  }
+]

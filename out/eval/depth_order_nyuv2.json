@@ -1,0 +1,28 @@
+{
+  "dataset": "NYUv2 RGB-D test split",
+  "num_scenes": 145,
+  "gt_instances_protocol": {
+    "scenes_with_pairs": 145,
+    "global_pairs": 14743,
+    "global_accuracy_median": 0.957064369531303,
+    "global_accuracy_boundary": 0.9110764430577223,
+    "touching_boundary_pairs": 2525,
+    "boundary_occlusion_accuracy_median": 0.8146534653465346,
+    "boundary_occlusion_accuracy_boundary": 0.8665346534653465,
+    "disagreement_touching_pairs": 207,
+    "disagreement_accuracy_median": 0.18357487922705315,
+    "disagreement_accuracy_boundary": 0.8164251207729468
+  },
+  "predicted_layers_protocol": {
+    "scenes_with_pairs": 142,
+    "global_pairs": 4166,
+    "global_accuracy_median": 0.9639942390782525,
+    "global_accuracy_boundary": 0.92966874699952,
+    "touching_boundary_pairs": 792,
+    "boundary_occlusion_accuracy_median": 0.8257575757575758,
+    "boundary_occlusion_accuracy_boundary": 0.8838383838383839,
+    "disagreement_touching_pairs": 78,
+    "disagreement_accuracy_median": 0.20512820512820512,
+    "disagreement_accuracy_boundary": 0.7948717948717948
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "images": 40,
+  "gt_instances": 119,
+  "instance_recall@0.5": 0.8991596638655462,
+  "mean_matched_IoU": 0.788715517614212,
+  "recomposition": {
+    "median": {
+      "psnr": 35.72584590450112,
+      "ssim": 0.9881566070741485
+    },
+    "boundary": {
+      "psnr": 35.73988275717635,
+      "ssim": 0.9883038451800576
+    },
+    "boundary+matting": {
+      "psnr": 34.874512605766526,
+      "ssim": 0.9861961156195832
+    }
+  },
+  "order_agreement_median_vs_boundary": 0.9045474587141253
+}

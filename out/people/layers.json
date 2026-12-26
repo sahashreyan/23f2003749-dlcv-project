@@ -1,0 +1,38 @@
+[
+  {
+    "index": 0,
+    "file": "layer_00_objects_skis.png",
+    "label": "skis",
+    "group": "objects",
+    "depth": 0.8745709657669067,
+    "order": "0 = nearest",
+    "visible_area": 3640,
+    "amodal_area": 3640,
+    "albedo_file": "layer_00_albedo.png",
+    "shading_file": "layer_00_shading.png"
+  },
+  {
+    "index": 1,
+    "file": "layer_01_people_person.png",
+    "label": "person",
+    "group": "people",
+    "depth": 0.7633757591247559,
+    "order": "0 = nearest",
+    "visible_area": 30253,
+    "amodal_area": 30628,
+    "albedo_file": "layer_01_albedo.png",
+    "shading_file": "layer_01_shading.png"
+  },
+  {
+    "index": 2,
+    "file": "layer_02_background_background.png",
+    "label": "background",
+    "group": "background",
+    "depth": 0.4072083830833435,
+    "order": "0 = nearest",
+    "visible_area": 272000,
+    "amodal_area": 272000,
+    "albedo_file": "layer_02_albedo.png",
+    "shading_file": "layer_02_shading.png"
+  }
+]
