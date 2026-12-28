@@ -11,7 +11,7 @@ Given a single RGB bitmap image, this pipeline decomposes the scene into a **dep
 ```text
 ├── layered_representation.ipynb   # Executed end-to-end Jupyter notebook (all stages + visuals + metrics)
 ├── make_notebook.py               # Script to regenerate layered_representation.ipynb
-├── REPORT.md                      # Full technical report (methodology, ablations, benchmarks, limitations)
+├── REPORT.pdf                     # 6-page technical report (methodology, ablations, benchmarks, limitations)
 ├── requirements.txt               # Python dependencies
 ├── app/
 │   └── demo.py                    # Interactive Gradio UI (RGBA layers, parallax GIF, albedo/shading)

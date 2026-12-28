@@ -23,6 +23,7 @@ out/sheet_cats.png
 out/sheet_street.png
 out/fig_*.png
 REPORT.docx
+REPORT.md
 out/cats/*.png
 out/kitchen/*.png
 out/people/*.png
