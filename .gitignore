@@ -21,7 +21,10 @@ out/layer*_albedo.png
 out/layer*_shading.png
 out/sheet_cats.png
 out/sheet_street.png
+out/fig_*.png
+REPORT.docx
 out/cats/*.png
 out/kitchen/*.png
 out/people/*.png
 out/street/*.png
+

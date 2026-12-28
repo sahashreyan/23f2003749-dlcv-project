@@ -16,3 +16,5 @@ requests
 nbformat
 nbconvert
 ipykernel
+python-docx
+pypdf
