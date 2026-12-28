@@ -13,8 +13,4 @@ matplotlib
 gradio
 pytest
 requests
-nbformat
-nbconvert
 ipykernel
-python-docx
-pypdf

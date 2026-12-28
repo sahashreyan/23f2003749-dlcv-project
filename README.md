@@ -10,7 +10,6 @@ Given a single RGB bitmap image, this pipeline decomposes the scene into a **dep
 ## Repository Structure
 ```text
 ├── layered_representation.ipynb   # Executed end-to-end Jupyter notebook (all stages + visuals + metrics)
-├── make_notebook.py               # Script to regenerate layered_representation.ipynb
 ├── REPORT.pdf                     # 6-page technical report (methodology, ablations, benchmarks, limitations)
 ├── requirements.txt               # Python dependencies
 ├── app/
@@ -43,11 +42,7 @@ pip install -r requirements.txt
 *(Model checkpoints download automatically to `~/.cache/huggingface` and `~/.cache/torch/hub/checkpoints/big-lama.pt` on first run.)*
 
 ### 2. Run the End-to-End Notebook
-Open `layered_representation.ipynb` in VS Code / Jupyter Lab, or re-execute from the terminal:
-```powershell
-python make_notebook.py
-jupyter nbconvert --to notebook --execute --inplace --ExecutePreprocessor.timeout=3000 layered_representation.ipynb
-```
+Open `layered_representation.ipynb` in VS Code or Jupyter Lab and run all cells.
 
 ### 3. Batch CLI
 ```powershell

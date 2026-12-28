@@ -7,6 +7,13 @@ __pycache__/
 venv/
 .env
 
+# Local authoring scripts & draft/prompt documents
+make_notebook.py
+src/build_report.py
+REPORT.docx
+REPORT.md
+Project_ Layered Representations from a Single Image.pdf
+
 # Downloaded evaluation datasets & model caches
 coco/
 models/
@@ -14,18 +21,11 @@ models/
 *.pth
 *.safetensors
 
-# Scratch logs & bulk per-layer PNG outputs
+# Scratch logs & intermediate/diagnostic PNG outputs
 out/*.txt
-out/*_test.png
-out/layer*_albedo.png
-out/layer*_shading.png
-out/sheet_cats.png
-out/sheet_street.png
-out/fig_*.png
-REPORT.docx
-REPORT.md
+out/*.png
+out/occlusion/*.png
 out/cats/*.png
 out/kitchen/*.png
 out/people/*.png
 out/street/*.png
-
